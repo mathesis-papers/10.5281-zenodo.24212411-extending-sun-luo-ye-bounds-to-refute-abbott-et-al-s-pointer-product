@@ -34,15 +34,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/abbott-2019-sequential-weak-pointer-bound/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.24212411-extending-sun-luo-ye-bounds-to-refute-abbott-et-al-s-pointer-product/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/abbott-2019-sequential-weak-pointer-bound/abbott-2019-sequential-weak-pointer-bound/zh/) · [Read in English](https://papers.trureturing.org/abbott-2019-sequential-weak-pointer-bound/abbott-2019-sequential-weak-pointer-bound/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.24212411-extending-sun-luo-ye-bounds-to-refute-abbott-et-al-s-pointer-product/abbott-2019-sequential-weak-pointer-bound/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.24212411-extending-sun-luo-ye-bounds-to-refute-abbott-et-al-s-pointer-product/abbott-2019-sequential-weak-pointer-bound/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/abbott-2019-sequential-weak-pointer-bound/abbott-2019-sequential-weak-pointer-bound/slides/) ([sources](books/abbott-2019-sequential-weak-pointer-bound/slides/)) · [Videos](https://papers.trureturing.org/abbott-2019-sequential-weak-pointer-bound/abbott-2019-sequential-weak-pointer-bound/films/) ([sources](books/abbott-2019-sequential-weak-pointer-bound/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.24212411-extending-sun-luo-ye-bounds-to-refute-abbott-et-al-s-pointer-product/abbott-2019-sequential-weak-pointer-bound/slides/) ([sources](books/abbott-2019-sequential-weak-pointer-bound/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.24212411-extending-sun-luo-ye-bounds-to-refute-abbott-et-al-s-pointer-product/abbott-2019-sequential-weak-pointer-bound/films/) ([sources](books/abbott-2019-sequential-weak-pointer-bound/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/abbott-2019-sequential-weak-pointer-bound/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.24212411-extending-sun-luo-ye-bounds-to-refute-abbott-et-al-s-pointer-product/mathesis-materials.json).
 
 ## Book and formalization
 
